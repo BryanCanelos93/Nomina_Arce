@@ -44,10 +44,10 @@ También puede abrirse el ejecutable `nomina.exe` en Windows.
 ## Mejoras de los colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
-|Colaborador 1| Usuario 1|Mejora1|Commit1|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|---|---|---|---|
+| Colaborador1 | usuario1 | Mejora1 | https://github.com/tu-usuario/Nomina_Arce/commit/1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b |
+| | | | |
+| | | | |
 
 
 ## Autor
