@@ -41,6 +41,15 @@ python nomina.py
 
 También puede abrirse el ejecutable `nomina.exe` en Windows.
 
+## Mejoras de los colaboradores
+
+| Colaborador | Usuario de GitHub | Mejora realizada | Commit |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+
 ## Autor
 
 Manuel Arce R. — Docente: Gregorio Cruz — 13/12/2026
