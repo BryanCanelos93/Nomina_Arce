@@ -44,7 +44,7 @@ También puede abrirse el ejecutable `nomina.exe` en Windows.
 ## Mejoras de los colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
-|---|---|---|---|
+|Colaborador 1| Usuario 1|Mejora1|Commit1|
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
