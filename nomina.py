@@ -124,6 +124,16 @@ else:
             print("Error: el bono no puede ser negativo.")
         except ValueError:
             print("Error: escriba solo números (ejemplo: 50 o 0).")
+    # Ingreso de meses trabajados para el acumulado navideño
+    while True:
+        try:
+            meses_trabajados = int(input("Número de meses trabajados (1 a 12): "))
+            if 1 <= meses_trabajados <= 12:
+                break
+            print("Error: los meses deben estar entre 1 y 12.")
+        except ValueError:
+            print("Error: escriba un número entero válido.")
+ 
     
     # Diás de falta en el mes enter 0 y 30
     while True:
@@ -160,6 +170,7 @@ else:
     # --------------------------------------------------------
     aporte_iess = total_ingresos * 0.0945 # aporte personal 9,45 %
     valor_dia = sueldo_base / 30
+    descuento_navideno = 7.00
     descuento_faltas = dias_falta * valor_dia
     total_descuentos = aporte_iess + anticipos + descuento_faltas
     sueldo_neto = total_ingresos - total_descuentos
@@ -195,11 +206,32 @@ else:
     print("DESCUENTOS")
     print(f"Aporte IESS (9.45%)    : $ {aporte_iess:,.2f}")
     print(f"Anticipos/préstamos    : $ {anticipos:,.2f}")
+    print(f"Fondo Bono Navideño    : $ {descuento_navideno:,.2f}")
     print(f"Descuento por faltas   : $ {descuento_faltas:,.2f}")
     print(f"Total descuentos       : $ {total_descuentos:,.2f}")
     print("=" * 40)
     print(f"Sueldo neto: $ {sueldo_neto:.2f}")
     print(f"Clasificación: {rango}")
+    print("=" * 40)
+
+    # --------------------------------------------------------
+    # 8. ACUMULADO MES A MES (BONO NAVIDEÑO) (COLABORACION BRYAN CANELOS)
+    # --------------------------------------------------------
+    print()
+    print("=" * 40)
+    print(f"  ACUMULADO BONO NAVIDEÑO ({meses_trabajados} MESES)")
+    print("=" * 40)
+    
+    acumulado = 0
+    meses = ["Mes 1", "Mes 2", "Mes 3", "Mes 4", "Mes 5", "Mes 6", 
+             "Mes 7", "Mes 8", "Mes 9", "Mes 10", "Mes 11", "Mes 12"]
+    
+    for i in range(meses_trabajados):
+        acumulado += descuento_navideno
+        print(f"{meses[i]:<8}: $ {acumulado:.2f}")
+        
+    print("-" * 40)
+    print(f"Total acumulado a la fecha: $ {acumulado:.2f}")
     print("=" * 40)
  
 print()
