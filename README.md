@@ -45,7 +45,8 @@ También puede abrirse el ejecutable `nomina.exe` en Windows.
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
 |---|---|---|---|
-| Colaborador1 | usuario1 | Mejora1 | https://github.com/tu-usuario/Nomina_Arce/commit/1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b |
+| Hugo Quinteros | hugovin89net
+ | Se agrega el calculo de descuento por faltas en días laborales. | https://github.com/alejandroarce01/Nomina_Arce/commit/dc3290119d83d39fb176987606e67d02daffb599 |
 | | | | |
 | | | | |
 
